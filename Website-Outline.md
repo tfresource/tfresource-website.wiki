@@ -38,8 +38,9 @@ Statistics / Econometrics
 This section deals with best practices for developing and delivering travel forecasting models.
 
 Model building blocks
+* Travel behavior data
 * Networks
-* TAZ layers
+* Zones
 * Socioeconomic data
 * Software for model development
   - Commercial packages
@@ -51,6 +52,13 @@ Model development techniques
   - Choice models
   - Destination choice models
   - Highway Assignment
+
+Mode-specific considerations
+* Freight modeling
+* Public transport (transit) modeling
+* Active transport (non-motorized) modeling
+* Shared mobility
+* Autonomous vehicles
 
 ## Model Application and Management
 This section deals with using travel forecasting models within public agencies. Topics include:
