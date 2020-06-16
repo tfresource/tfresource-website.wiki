@@ -6,7 +6,7 @@ In an effort to be the most useful website possible, I strongly believe that we 
 
 I have proposed an outline below. I invite comments and revisions.
 
-## Theory
+## Principles and Concepts
 This section deals with the behavioral and mathematical theory underlying travel forecast models.
 
 Concepts of Travel Behavior
