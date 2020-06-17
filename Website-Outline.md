@@ -21,7 +21,9 @@ Travel Behavior Models
 * Trip Distribution
 * Destination Choice
 * Mode Choice
+* Time-of-day Choice
 * Static Assignment Theory
+* Dynamic Assignment Theory
 * Land Use Models
 
 Statistics / Econometrics
