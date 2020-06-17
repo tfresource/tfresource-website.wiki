@@ -61,6 +61,7 @@ Mode-specific considerations
 * Active transport (non-motorized) modeling
 * Shared mobility
 * Autonomous vehicles
+* Urban Air Mobility
 
 ## Model Application and Management
 This section deals with using travel forecasting models within public agencies. Topics include:
@@ -68,3 +69,4 @@ This section deals with using travel forecasting models within public agencies. 
 * Strategic models
 * Model peer review practices
 * Integrated models
+* Traffic microsimulation
