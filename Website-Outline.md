@@ -29,7 +29,7 @@ Travel Behavior Models
 Statistics / Econometrics
 * Growth rate functions
 * Iterative proportional fitting
-* Regression
+* Regression analysis
 * Choice models
 * Advanced choice models
 * Coordinated choice models
