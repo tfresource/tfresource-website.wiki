@@ -12,7 +12,7 @@ This section deals with the behavioral and mathematical theory underlying travel
 Concepts of Travel Behavior
 * Value of Time
 * Accessibility
-* Derived Demand / Trip Purposes
+* Induced Demand / Derived Demand / Trip Purposes
 * Trip-based and Activity-based distinctions
 
 Travel Behavior Models
