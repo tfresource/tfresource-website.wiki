@@ -5,7 +5,7 @@ We will be using some of Zoom's breakout room and collaboration features; you wi
 ## Agenda
 
 1. Committee overview (20 min) 
-  - Introductions
+  - Introductions [Sign Up](https://docs.google.com/spreadsheets/d/1KC7kHTz75H8u7QyD460pBS8nbzNZ32e4FdMOFgKqSc4/edit?usp=sharing)
   - History of the Committee / Goals
 2. Accomplishments in 2020 (10 min)
   - Introduced an Outline
