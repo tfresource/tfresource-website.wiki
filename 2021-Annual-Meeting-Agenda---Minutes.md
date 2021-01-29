@@ -28,6 +28,7 @@ We will be using some of Zoom's breakout room and collaboration features; you wi
   - Host a content charette (virtually or in-person). Potential topics:
     - Network Assignment / Modeling
     - Model application and scenario management
+    - Machine learning
     - Travel models for transportation equity
 4. Instruction: How to create and use Issues (20 min)
 5. Breakout Activity (30 min)
