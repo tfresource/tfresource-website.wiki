@@ -6,5 +6,8 @@
 ## Agenda Items:
 * Google Analytics / Ackee discussion
 * Committee Outreach assignments
+  * survey methods manual- edit access to them?
+  * machine learning
+  * urban data
 * Issue triage / assignments
 * Content Charette? (Maybe push to March)
