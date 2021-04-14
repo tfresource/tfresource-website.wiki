@@ -5,7 +5,12 @@
 ## Agenda
   - Role for a subcommittee secretary
     - I have a hard time keeping the contributor / invite list up to date, apparently. 
+    - *will ask dave for recommendations*
   - Develop TFR into a printed manual that can be updated regularly?
+    - FHWA might be able to request discretionary funds later in the year.
+    - Probably need to wait until we have a new section liaison
+    - How much is the budget for HCM? What would be the budget for this?
+    - Are we trying to establish standards? Is that desired?
   - Google Analytics
   - Committee Outreach Update
     - Survey Methods (Eric / Billy)
